@@ -476,6 +476,10 @@ e `syncAdLibExtras`. **My chants depende dela** (não funciona sem ela).
   `clear-main.png` do Benjamin) e `faq`. Os ícones do Benjamin continuam em `icon/`.
 - **Release no GitHub:** tag `cantemus-v<versão>` (as tags sem prefixo, como `1.9.32`, são do
   Benjamin), título "Cantemus <versão>", com o APK de release assinado anexado.
+- **Atualizações pelo Obtainium** (desde 2026-12-01; README e página Sobre explicam): o app Obtainium lê os
+  Releases de `github.com/hangueth/jgabc` e avisa/instala a versão nova. Para isso continuar funcionando:
+  só publicar Releases do Cantemus no fork, sempre com **um** APK anexado, assinado com a chave definitiva e com
+  `version` maior no `config.xml`/`package.json`. O IzzyOnDroid foi descartado: recusa apps com código feito por IA.
 
 ---
 
