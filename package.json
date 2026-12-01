@@ -55,7 +55,7 @@
     "es6-promise-plugin": "^4.2.2",
     "hypher": "^0.2.5",
     "jspdf": "^4.2.1",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.1",
     "svg2pdf.js": "^2.9.0"
   }
 }

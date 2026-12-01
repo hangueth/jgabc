@@ -28,8 +28,9 @@ that shows the chants of the Mass (Introit, Gradual, Alleluia, Offertory, Commun
 ordinary) for any day of the year, in Gregorian notation, ready to sing, print or play.
 
 Cantemus is **not a competing app**: it is a lab. New ideas are tried with a real choir first, and
-the ones that work well are offered to Chant Tools. The **+** button (more than one chant in an ad
-libitum slot) started here and is now part of Chant Tools 1.19.0.
+the ones that work well are offered to Chant Tools. More than one chant in an ad libitum slot
+(now with empty menus around each chosen chant) and the fix for the repetitur of the hymns started
+here and are now part of Chant Tools (1.19.0 and 1.19.2).
 
 ## What's different from Chant Tools
 
@@ -104,8 +105,9 @@ Bloomfield que mostra os cantos da Missa (Intróito, Gradual, Aleluia, Ofertóri
 ordinário) de qualquer dia do ano, em notação gregoriana, prontos para cantar, imprimir ou ouvir.
 
 O Cantemus **não é um aplicativo concorrente**: é um laboratório. As ideias novas são testadas
-primeiro com um coro de verdade, e as que funcionam bem são oferecidas ao Chant Tools. O botão
-**+** (mais de um canto num mesmo ad libitum) nasceu aqui e hoje faz parte do Chant Tools 1.19.0.
+primeiro com um coro de verdade, e as que funcionam bem são oferecidas ao Chant Tools. Mais de um
+canto num mesmo ad libitum (agora com menus vazios em volta de cada canto escolhido) e o conserto do
+repetitur dos hinos nasceram aqui e hoje fazem parte do Chant Tools (1.19.0 e 1.19.2).
 
 ## O que muda em relação ao Chant Tools
 

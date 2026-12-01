@@ -21,7 +21,7 @@ de bordo (`DIARIO-DE-BORDO.md`, na pasta do projeto, fora do repositório).
 1. [Visão geral do projeto](#1-visão-geral-do-projeto)
 2. [Como o Chant Tools funciona por dentro](#2-como-o-chant-tools-funciona-por-dentro)
 3. [Funcionalidade: cantos ad libitum adicionados](#3-funcionalidade-cantos-ad-libitum-adicionados)
-4. [Funcionalidade: vários cantos por ad libitum (botão +)](#4-funcionalidade-vários-cantos-por-ad-libitum-botão-)
+4. [Funcionalidade: vários cantos por ad libitum (menus vazios)](#4-funcionalidade-vários-cantos-por-ad-libitum-menus-vazios)
 5. [Funcionalidade: My chants (biblioteca pessoal)](#5-funcionalidade-my-chants-biblioteca-pessoal)
 6. [Funcionalidade: endereço próprio e links do app](#6-funcionalidade-endereço-próprio-e-links-do-app)
 7. [Funcionalidade: identidade do app (Cantemus)](#7-funcionalidade-identidade-do-app-cantemus)
@@ -48,8 +48,8 @@ de bordo (`DIARIO-DE-BORDO.md`, na pasta do projeto, fora do repositório).
 ```
 upstream/master ─────────────┬──────────────► (atualizações do Benjamin)
                              │
-                 multiple-ad-libitum           ← só o botão +; aceito pelo Benjamin (PR #127,
-                             │                    Chant Tools 1.19.0)
+                 multiple-ad-libitum           ← vários cantos por ad libitum; aceito pelo Benjamin
+                             │                    (PRs #127 e #130, Chant Tools 1.19.0 e 1.19.2)
                              ▼
                           cantemus             ← versão web do Cantemus: tudo o que é nosso
                              │                    (publicada em hangueth.github.io/jgabc)
@@ -59,9 +59,10 @@ upstream/cordova ──► cantemus-app             ← o app Android (pasta jga
 
 - **`master`**: cópia do original, sem mudanças nossas.
 - **`multiple-ad-libitum`**: só a funcionalidade do botão **+**. Ficou separada para virar um
-  *pull request* sem levar o resto; o Benjamin a incorporou (PR #127) e ela já está no
-  `upstream/master`, então este branch não precisa mais de manutenção.
-- **`cantemus`**: a versão web completa do Cantemus (cantos, botão +, My chants, links próprios).
+  *pull request* sem levar o resto; o Benjamin a incorporou (PR #127) e depois trocou o + pelos
+  menus vazios (PR #130, do branch `ad-libitum-dropdowns`). Os dois já estão no `upstream/master`
+  e não precisam mais de manutenção.
+- **`cantemus`**: a versão web completa do Cantemus (My chants, tradução, links próprios).
 - **`cantemus-app`**: o app. Nasce do branch `cordova` do Benjamin e recebe o `cantemus` por merge.
 
 ### Pastas no computador
@@ -192,73 +193,79 @@ GregoBase no ar; Node.js; `npm install` feito na pasta `jgabc`.
 
 ---
 
-## 4. Funcionalidade: vários cantos por ad libitum (botão +)
+## 4. Funcionalidade: vários cantos por ad libitum (menus vazios)
 
-**Branch:** `multiple-ad-libitum` (e incluída em `cantemus`). **Status:** **aceita.** Oferecida
-na issue <https://github.com/bbloomf/jgabc/issues/126>; o Benjamin abriu o PR
-<https://github.com/bbloomf/jgabc/pull/127> com os nossos dois commits (autoria `hangueth`),
-juntou em 2026-11-21 e lançou no **Chant Tools 1.19.0**. Agora é código do Benjamin: mudanças
-nele devem ser propostas a ele.
+**Status:** **aceita; agora é código do Benjamin.** Começou como um botão **+** (com **×** para remover),
+oferecido na issue <https://github.com/bbloomf/jgabc/issues/126> e aceito no PR
+<https://github.com/bbloomf/jgabc/pull/127> (Chant Tools 1.19.0). Depois o Benjamin sugeriu, na mesma
+issue, trocar os botões por menus vazios; fizemos o protótipo (branch `ad-libitum-dropdowns`), o usuário
+aprovou no celular e o Benjamin o juntou sem mudanças no PR <https://github.com/bbloomf/jgabc/pull/130>
+(2026-11-28, Chant Tools 1.19.2). Os branches `multiple-ad-libitum` e `ad-libitum-dropdowns` não precisam
+mais de manutenção. Mudanças aqui devem ser propostas a ele.
 
 ### O que faz
-- Cada um dos 4 ad libitum ganha um botão **+**. Cada clique acrescenta mais um canto logo
-  abaixo (depois dos extras que já existirem ali).
-- Os extras têm um **×** para removê-los.
-- Os extras entram no PDF e no menu "Include in PDF", na ordem da página.
-- Tudo fica no link: abrir ou compartilhar a URL reproduz os extras.
+- Cada um dos 4 ad libitum começa com **um menu só**, como antes.
+- Ao escolher um canto, aparece um **menu vazio acima e outro abaixo** dele: escolher um canto
+  num deles acrescenta outro antes ou depois.
+- Escolher "Select ad lib. chant" num menu **remove** aquele canto; os menus vazios que ficam
+  juntos viram um só.
+- Os cantos entram no PDF e no menu "Include in PDF", na ordem da página.
+- Tudo fica no link: abrir ou compartilhar a URL reproduz os cantos.
 - "Clear selections" remove os extras.
 
 ### Como funciona
 
 **Nomes das partes.** Os 4 originais são `custom1`…`custom4`. Os extras recebem `custom5`,
 `custom6`… (um contador, `nextAdLibIndex`), não importa onde estejam. Cada extra guarda o
-**grupo** (o ad libitum ao qual pertence) no atributo `ad-lib-group`.
+**grupo** (o ad libitum ao qual pertence) no atributo `ad-lib-group`. Com um canto escolhido,
+o primeiro menu do grupo (`custom<n>`) fica sempre vazio, e os cantos ficam nos extras.
 
 > Os nomes precisam terminar em número (`custom7`, e não `custom3b`), porque o código original
 > descobre a parte pelo id do elemento com a expressão `/[A-Z][a-z]+\d*$/`.
 
-**Formato na URL.** Os extras de cada grupo ficam numa chave só, em ordem:
+**Formato na URL.** Os extras de cada grupo ficam numa chave só, em ordem (`no` = menu vazio):
 
 ```
-#custom3=2014#custom3more=3973,3020,no
+#custom3more=2092,no,4010,no
 ```
 
-significa: no ad libitum da Comunhão (`custom3`), o canto 2014; depois dele, mais três: 3973,
-3020 e um ainda sem canto (`no`).
+significa: no ad libitum da Comunhão, o menu vazio de cima (`custom3`, que não aparece), o
+canto 2092, um vazio, o 4010 e um vazio. Links antigos (`#custom3=2092`, com ou sem
+`custom3more`) continuam abrindo, já com os menus vazios.
 
 **Funções** (em `propers.js`, logo depois do tratamento dos menus `[part^=custom] select`):
 
 | Função | Papel |
 |---|---|
 | `$adLibTemplate` | Cópia "limpa" do bloco `#divCustom1`, feita antes de qualquer canto ser desenhado; é o molde dos extras |
-| `addAdLibExtra(group, id)` | Cria um extra: clona o molde, renomeia ids, insere na página e no menu "Include in PDF", cria `sel[part]` e chama `updatePart` |
+| `addAdLibExtra(group, id, $after)` | Cria um extra depois de `$after`: clona o molde, renomeia ids, insere na página e no "Include in PDF", chama `updatePart` |
 | `removeAdLibExtra(part)` | Remove o bloco, a entrada do PDF e o estado (`sel`, `selCustom`, `includePropers`) |
 | `removeAllAdLibExtras()` | Usada por "Clear selections" |
-| `getAdLibExtrasHash()` | Monta as chaves `custom<n>more` a partir da página |
+| `normalizeAdLibGroup(group)` | Arruma o grupo: menu vazio acima e abaixo de cada canto, sem dois vazios seguidos |
+| `getAdLibExtrasHash()` | Monta as chaves `custom<n>` e `custom<n>more` a partir da página |
 | `syncAdLibExtras(hash)` | O caminho inverso: cria, remove e seleciona extras para bater com a URL. É chamada em `hashChanged()` |
-| handler `change` em `[ad-lib-group] select` | Trata a troca de canto num extra (os originais têm o handler do Benjamin) |
-| handlers `.btn-ad-lib-add` / `.btn-ad-lib-remove` | Os botões + e × |
+| handlers `change` em `select[id^=selCustom]` | Troca de canto; o segundo chama `normalizeAdLibGroup` e atualiza a URL |
 
-**CSS:** `.child-main.ad-lib-menu` em `propers.css` mantém o botão na linha do menu
-(o menu encolhe; importante no celular).
+**Ponto de contato com o My chants** (só no Cantemus): a opção "+ Add a chant from GregoBase…"
+de cada menu não é um canto, então os dois handlers acima saem logo quando ela é escolhida
+(`this.value == addMyChantValue`); sem isso, os menus seriam rearrumados antes de o diálogo abrir.
 
-### Fluxo ao clicar em +
+### Fluxo
 
 ```
-clique no + ─► addAdLibExtra(grupo) ─► bloco novo na página + entrada no "Include in PDF"
-            └► addToHash(getAdLibExtrasHash()) ─► URL ganha custom<n>more=...
-escolher canto no extra ─► handler change ─► updatePart(part) ─► baixa e desenha o GABC
-abrir um link ─► hashChanged() ─► syncAdLibExtras(hash) ─► recria os extras
+escolher canto ─► updatePart(part) ─► baixa e desenha o GABC
+              └► normalizeAdLibGroup ─► menus vazios em volta ─► addToHash(getAdLibExtrasHash())
+abrir um link ─► hashChanged() ─► syncAdLibExtras(hash) ─► recria os extras e normaliza
 ```
 
 ### Dependências (no código do Benjamin)
 `updatePart`, `sel`, `selCustom`, `includePropers`, `makeChantContextForSel`, `addToHash`,
 `hashChanged`, `updateQuickPdf`, `getPdfPartList` (lê os `[part]` em ordem de página) e
-`clearSelections`. Se o Benjamin renomear qualquer um deles, esta funcionalidade precisa de ajuste.
+`clearSelections`.
 
 ### Limitações
-- O **+** só existe nos 4 pontos originais; não dá para criar um ad libitum num lugar novo.
-- Não dá para reordenar extras (só remover e adicionar de novo).
+- Só existe nos 4 pontos originais; não dá para criar um ad libitum num lugar novo.
+- Não dá para arrastar e reordenar (só remover e escolher de novo onde se quer).
 
 ---
 
@@ -389,8 +396,8 @@ código), mas some se o app for desinstalado ou os dados do site forem apagados.
 ### Dependências
 GregoBase (`download.php`); `cordova-plugin-advanced-http` e `cordova-plugin-x-socialsharing` (app); `localStorage`; jQuery;
 funções do Benjamin: `populate`, `mapNameToTitle`, `miscChants`, `updatePart`, `hashChanged`,
-`lastHandledHash`, `selCustom`; e, da funcionalidade do botão +, `$adLibTemplate`, `adLibGroups`
-e `syncAdLibExtras`. **My chants depende do botão +** (não funciona sem ele).
+`lastHandledHash`, `selCustom`; e, da funcionalidade dos vários cantos por ad libitum (seção 4), `$adLibTemplate`, `adLibGroups`
+e `syncAdLibExtras`. **My chants depende dela** (não funciona sem ela).
 
 ### Limitações
 - Os cantos entram **sem a limpeza do latim** do `download-gabc.js` (ela só roda em Node).
@@ -408,7 +415,7 @@ e `syncAdLibExtras`. **My chants depende do botão +** (não funciona sem ele).
 ### O que faz
 - O botão de compartilhar gera links para **<https://hangueth.github.io/jgabc/propers.html#…>**.
 - No Android com o Cantemus instalado, esses links **abrem direto no app**.
-- Sem o app, abrem o site do Cantemus no navegador (com o botão + e os cantos oficiais do
+- Sem o app, abrem o site do Cantemus no navegador (com os menus ad libitum e os cantos oficiais do
   Cantemus; cantos de "My chants" pedem para colar o GABC).
 
 ### Como funciona
@@ -492,7 +499,7 @@ flowchart TD
 **Resumo em palavras:**
 - *Cantos adicionados* dependem só do `download-gabc.js` e do GregoBase.
 - *Botão +* depende das funções de partes, URL e PDF do `propers.js` do Benjamin.
-- *My chants* depende do *botão +*, do `propers.js` e, no app, do plugin nativo.
+- *My chants* depende dos *vários cantos por ad libitum*, do `propers.js` e, no app, do plugin nativo.
 - *Links próprios* dependem do GitHub Pages, do `assetlinks.json` **e da chave de assinatura**.
 
 ---
@@ -799,6 +806,11 @@ confirmar com o coral que o som melhorou.
   da versão instalada. Distribua sempre APKs de **release**, assinados com
   `~/.local/opt/cantemus-release/cantemus-release.jks`, e **guarde backup** dele e da `senha.txt`
   fora deste computador. Perder a chave = não conseguir mais atualizar o app de ninguém.
+- **Testes do Benjamin no `cantemus`.** Alguns testes (`tests/propers-hash-initialization.test.js` e outros)
+  rodam pedaços do `propers.js` sem carregar o `js/my-chants.js`, e falham com
+  `MyChants is not defined` / `offerMissingMyChants is not defined` (20 falhas em 2026-12-01). Não é defeito
+  do app; o que vale é o teste no navegador. No `upstream/master` puro, 9 testes do transcritor também
+  falhavam nessa data (código dele).
 - **Site público.** Tudo no branch `cantemus` é publicado em `hangueth.github.io/jgabc`
   (inclusive este documento). Não coloque nada pessoal no repositório.
 - **`.well-known` e Jekyll.** O GitHub Pages ignora pastas que começam com ponto, a menos que
