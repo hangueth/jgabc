@@ -55,6 +55,11 @@ here and are now part of Chant Tools (1.19.0 and 1.19.2).
 3. Tap **Install**. To update later, download the new version and install it the same way, over
    the old one; your chants are kept.
 
+**Updates without checking by hand:** install [Obtainium](https://github.com/ImranR98/Obtainium/releases)
+(the file ending in `arm64-v8a.apk` works on most phones), tap **Add App**, paste
+`https://github.com/hangueth/jgabc` and tap **Add**. Obtainium then tells you when a new version of
+Cantemus comes out, and installs it with one tap.
+
 No phone? Everything also works in the [browser](https://hangueth.github.io/jgabc/propers.html).
 
 ## Choosing the language
@@ -132,6 +137,11 @@ repetitur dos hinos nasceram aqui e hoje fazem parte do Chant Tools (1.19.0 e 1.
    ou pelo gerenciador de arquivos: permita.
 3. Toque em **Instalar**. Para atualizar depois, baixe a versão nova e instale do mesmo jeito, por
    cima da antiga; os seus cantos continuam lá.
+
+**Atualizações sem precisar conferir:** instale o [Obtainium](https://github.com/ImranR98/Obtainium/releases)
+(o arquivo que termina em `arm64-v8a.apk` serve na maioria dos celulares), toque em **Add App**, cole
+`https://github.com/hangueth/jgabc` e toque em **Add**. Daí em diante, o Obtainium avisa quando sai uma
+versão nova do Cantemus e a instala com um toque.
 
 Sem celular Android? Tudo funciona também no [navegador](https://hangueth.github.io/jgabc/propers.html).
 
