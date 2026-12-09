@@ -1,0 +1,289 @@
+﻿nº;título;tipo;seção;id_gregobase;origem_id;arquivo
+1;Adoramus te sanctissime;Antiphona;De Sanctissima Eucharistia;3348;nome do arquivo;03348_Adoramus-te-sanctissime
+2;Adoremus in æternum;Antiphona;De Sanctissima Eucharistia;3017;nome do arquivo;03017_Adoremus-in-aeternum
+3;Adoremus in aeternum I;Varia;De Sanctissima Eucharistia;4009;nome do arquivo;04009_Adoremus-in-aeternum-I
+4;Adoremus in aeternum II;Antiphona;De Sanctissima Eucharistia;4010;nome do arquivo;04010_Adoremus-in-aeternum-II
+5;Adoro te devote;Hymnus;De Sanctissima Eucharistia;3020;chant-tools sim=1.00 (cand 3020);adoro_te_devote_solesmes
+6;Anima Christi;Varia;De Sanctissima Eucharistia;3022;nome do arquivo;03022_Anima-Christi
+7;Anima Christi II;Varia;De Sanctissima Eucharistia;8175;nome do arquivo;08175_Anima-Christi-II
+8;Anima Christi III;Varia;De Sanctissima Eucharistia;8176;nome do arquivo;08176_Anima-Christi-III
+9;Anima Christi IV;Varia;De Sanctissima Eucharistia;8300;chant-tools sim=1.00 (cand 8300);va--anima_christi_iv--
+10;Ave verum;Varia;De Sanctissima Eucharistia;3962;nome do arquivo;03962_Ave-verum
+11;Benedicam Dominum;Responsorium breve;De Sanctissima Eucharistia;4012;nome do arquivo;04012_Benedicam-Dominum
+12;Benedictus es Domine Deus;Hymnus;De Sanctissima Eucharistia;2166;nome do arquivo;02166_Benedictus-es-Domine-Deus
+13;Cantate Domino;Antiphona;De Sanctissima Eucharistia;10302;nome do arquivo;10302_Cantate-Domino
+14;Cibavit illos. I;Responsorium breve;De Sanctissima Eucharistia;3346;nome do arquivo;03346_Cibavit-illos.-I
+15;Cibavit illos. II;Responsorium breve;De Sanctissima Eucharistia;3347;nome do arquivo;03347_Cibavit-illos.-II
+16;Ecce panis Angelorum;Hymnus;De Sanctissima Eucharistia;3342;nome do arquivo;03342_Ecce-panis-Angelorum
+17;Ego sum panis. I;Antiphona;De Sanctissima Eucharistia;3343;nome do arquivo;03343_Ego-sum-panis-vivus.-I
+18;Ego sum panis. II;Antiphona;De Sanctissima Eucharistia;3344;nome do arquivo;03344_Ego-sum-panis-vivus.-II
+19;Ego sum panis. III;Antiphona;De Sanctissima Eucharistia;3345;nome do arquivo;03345_Ego-sum-panis.-III
+20;Gustate;;De Sanctissima Eucharistia;7831;nome do arquivo;07831_Gustate
+21;Homo quidam fecit coenam magnam;Responsorium;De Sanctissima Eucharistia;3352;nome do arquivo;03352_Homo-quidam-fecit-coenam-magnam
+22;Immolabit haedum;Responsorium;De Sanctissima Eucharistia;3957;nome do arquivo;03957_Immolabit-haedum
+23;Jesu dulcis amor;Hymnus;De Sanctissima Eucharistia;3311;nome do arquivo;03311_Jesu-dulcis-amor
+24;Jesu nostra refectio;Varia;De Sanctissima Eucharistia;3321;nome do arquivo;03321_Jesu-nostra-refectio
+25;Laudemus Dominum;Antiphona;De Sanctissima Eucharistia;4011;nome do arquivo;04011_Laudemus-Dominum
+26;Misericordias Domini;Responsorium breve;De Sanctissima Eucharistia;4015;nome do arquivo;04015_Misericordias-Domini
+27;O panis dulcissime;Sequentia;De Sanctissima Eucharistia;3350;nome do arquivo;03350_O-panis-dulcissime
+28;O quam suavis;Antiphona;De Sanctissima Eucharistia;2826;nome do arquivo;02826_O-quam-suavis
+29;O sacrum convivium;Antiphona;De Sanctissima Eucharistia;4020;nome do arquivo;04020_O-sacrum-convivium
+30;O salutaris Hostia I;Hymnus;De Sanctissima Eucharistia;3335;nome do arquivo;03335_O-salutaris-Hostia-I
+31;O salutaris Hostia II;Hymnus;De Sanctissima Eucharistia;3336;nome do arquivo;03336_O-salutaris-Hostia-II
+32;O salutaris Hostia III;Hymnus;De Sanctissima Eucharistia;3337;nome do arquivo;03337_O-salutaris-Hostia-III
+33;O salutaris Hostia IV;Hymnus;De Sanctissima Eucharistia;3338;nome do arquivo;03338_O-salutaris-Hostia-IV
+34;O salutaris Hostia V;Hymnus;De Sanctissima Eucharistia;3339;nome do arquivo;03339_O-salutaris-Hostia-V
+35;O salutaris Hostia VI;Hymnus;De Sanctissima Eucharistia;3340;nome do arquivo;03340_O-salutaris-Hostia-VI
+36;O salutaris Hostia VII;Hymnus;De Sanctissima Eucharistia;3341;nome do arquivo;03341_O-salutaris-Hostia-VII
+37;Omnes Gentes;Varia;De Sanctissima Eucharistia;18713;nome do arquivo;18713_Omnes-Gentes
+38;Pange lingua... Corporis;Hymnus;De Sanctissima Eucharistia;1310;nome do arquivo;01310_Pange-lingua-Corporis
+39;Pange lingua... Corporis (alter tonus);Hymnus;De Sanctissima Eucharistia;2888;nome do arquivo;02888_Pange-lingua-Corporis-alter-tonus
+40;Panis angelicus I;Hymnus;De Sanctissima Eucharistia;3334;nome do arquivo;03334_Panis-angelicus-I
+41;Panis angelicus II;Hymnus;De Sanctissima Eucharistia;3960;nome do arquivo;03960_Panis-angelicus-II
+42;Panis angelicus III;Hymnus;De Sanctissima Eucharistia;3961;nome do arquivo;03961_Panis-angelicus-III
+43;Sacris solemniis;Hymnus;De Sanctissima Eucharistia;2274;nome do arquivo;02274_Sacris-solemniis
+44;Sacris solemniis (alter tonus);Hymnus;De Sanctissima Eucharistia;1917;nome do arquivo;01917_Sacris-solemniis-another-chant
+45;Tantum ergo I;Hymnus;De Sanctissima Eucharistia;3992;nome do arquivo;03992_Tantum-ergo-I
+46;Tantum ergo III;Hymnus;De Sanctissima Eucharistia;3995;nome do arquivo;03995_Tantum-ergo-III
+47;Tantum ergo IV;Hymnus;De Sanctissima Eucharistia;3996;nome do arquivo;03996_Tantum-ergo-IV
+48;Tantum ergo V;Hymnus;De Sanctissima Eucharistia;3997;nome do arquivo;03997_Tantum-ergo-V
+49;Tantum ergo VI;Hymnus;De Sanctissima Eucharistia;3998;nome do arquivo;03998_Tantum-ergo-VI
+50;Tantum ergo VII;Hymnus;De Sanctissima Eucharistia;3999;nome do arquivo;03999_Tantum-ergo-VII
+51;Tantum ergo VIII;Hymnus;De Sanctissima Eucharistia;4000;nome do arquivo;04000_Tantum-ergo-VIII
+52;Tantum ergo IX;Hymnus;De Sanctissima Eucharistia;4001;nome do arquivo;04001_Tantum-ergo-IX
+53;Tantum ergo X;Hymnus;De Sanctissima Eucharistia;4002;nome do arquivo;04002_Tantum-ergo-X
+54;Tantum ergo XI;Hymnus;De Sanctissima Eucharistia;4003;nome do arquivo;04003_Tantum-ergo-XI
+55;Tantum ergo XII;Hymnus;De Sanctissima Eucharistia;4004;nome do arquivo;04004_Tantum-ergo-XII
+56;Tantum ergo XIII;Hymnus;De Sanctissima Eucharistia;4005;nome do arquivo;04005_Tantum-ergo-XIII
+57;Tantum ergo XIV;Hymnus;De Sanctissima Eucharistia;4006;nome do arquivo;04006_Tantum-ergo-XIV
+58;Tantum ergo XV;Hymnus;De Sanctissima Eucharistia;4007;nome do arquivo;04007_Tantum-ergo-XV
+59;Tantum ergo (tonus hispanicus);Hymnus;De Sanctissima Eucharistia;3041;nome do arquivo;03041_Tantum-ergo-Spanish-chant
+60;Tantum ergo II (tonus italicus);Hymnus;De Sanctissima Eucharistia;3994;nome do arquivo;03994_Tantum-ergo-II_Italian_
+61;Tantum ergo (tonus modernus);Hymnus;De Sanctissima Eucharistia;3043;nome do arquivo;03043_Tantum-ergo-modern-chant
+62;Te decet laus;Hymnus;De Sanctissima Eucharistia;3044;nome do arquivo;03044_Te-decet-laus
+63;Te decet laus II;Hymnus;De Sanctissima Eucharistia;4013;nome do arquivo;04013_Te-decet-laus-II
+64;Te laudamus;Varia;De Sanctissima Eucharistia;4014;nome do arquivo;04014_Te-laudamus
+65;Ubi caritas et amor;Varia;De Sanctissima Eucharistia;3963;nome do arquivo;03963_Ubi-caritas-et-amor
+66;Unus panis;Responsorium;De Sanctissima Eucharistia;3956;nome do arquivo;03956_Unus-panis
+67;Venite populi;Varia;De Sanctissima Eucharistia;3351;nome do arquivo;03351_Venite-populi
+68;Verbum supernum prodiens nec;Hymnus;De Sanctissima Eucharistia;53;nome do arquivo;00053_Verbum-supernum-prodiens-nec
+69;Conditor alme siderum;Hymnus;De Adventu Domini;7424;nome do arquivo;07424_Conditor-alme-siderum
+70;Creator alme siderum;Hymnus;De Adventu Domini;2134;nome do arquivo;02134_Creator-alme-siderum
+71;En clara vox;Hymnus;De Adventu Domini;3958;nome do arquivo;03958_En-clara-vox
+72;O Adonai;Antiphona;De Adventu Domini;2596;nome do arquivo;02596_O-Adonai
+73;O Clavis David;Antiphona;De Adventu Domini;2877;nome do arquivo;02877_O-Clavis-David
+74;O Emmanuel;Antiphona;De Adventu Domini;2483;nome do arquivo;02483_O-Emmanuel
+75;O Oriens;Antiphona;De Adventu Domini;2371;nome do arquivo;02371_O-Oriens
+76;O radix Jesse;Antiphona;De Adventu Domini;2203;nome do arquivo;02203_O-radix-Jesse
+77;O Rex gentium;Antiphona;De Adventu Domini;2133;nome do arquivo;02133_O-Rex-gentium
+78;O Sapientia;Antiphona;De Adventu Domini;2169;nome do arquivo;02169_O-Sapientia
+79;Qui regis sceptra;Sequentia;De Adventu Domini;3959;nome do arquivo;03959_Qui-regis-sceptra
+80;Regnantem sempiterna;Sequentia;De Adventu Domini;4034;nome do arquivo;04034_Regnantem-sempiterna
+81;Rorate caeli;Varia;De Adventu Domini;2719;chant-tools sim=1.00 (cand 2719);rorate_caeli
+82;Veni veni Emmanuel;Hymnus;De Adventu Domini;7426;chant-tools sim=1.00 (cand 7426);hy--veni_veni_emmanuel--solesmes
+83;A solis ortus cardine;Hymnus;De Nativitate Domini;;chant-tools sim=0.85 (cand 2628);hy--a_solis_ortus_cardine--solesmes_1961_1
+84;Crudelis Herodes Deum;Hymnus;De Nativitate Domini;2129;nome do arquivo;02129_Crudelis-Herodes-Deum
+85;Crudelis Herodes Deum (alter tonus);Hymnus;De Nativitate Domini;1825;nome do arquivo;01825_Crudelis-Herodes-Deum-another-chant
+86;Ecce nomen Domini Emmanuel;Varia;De Nativitate Domini;3964;nome do arquivo;03964_Ecce-nomen-Domini-Emmanuel
+87;Jesu Redemptor omnium (T. Nativitatis);Hymnus;De Nativitate Domini;3001;nome do arquivo;03001_Jesu-Redemptor-omnium-T-Nativitatis
+88;O beata infantia;Antiphona;De Nativitate Domini;3965;nome do arquivo;03965_O-beata-infantia
+89;O lux beata Cælitum;Hymnus;De Nativitate Domini;2224;nome do arquivo;02224_O-lux-beata-Caelitum
+90;O sola magnarum;Hymnus;De Nativitate Domini;2999;nome do arquivo;02999_O-sola-magnarum
+91;Puer natus in Bethlehem;Canticum;De Nativitate Domini;7462;nome do arquivo;07462_Puer-natus-in-Bethlehem
+92;Verbum caro factum est;Responsorium breve;De Nativitate Domini;4035;nome do arquivo;04035_Verbum-caro-factum-est
+93;Jesu decus angelicum;Hymnus;De Dulcissimo Nomine Jesu;3967;nome do arquivo;03967_Jesu-decus-angelicum
+94;Jesu dulcis memoria;Hymnus;De Dulcissimo Nomine Jesu;3968;nome do arquivo;03968_Jesu-dulcis-memoria
+95;Lux alma Jesu;Hymnus;De Dulcissimo Nomine Jesu;4041;nome do arquivo;04041_Lux-alma-Jesu
+96;Attende Domine;Varia;De Poenitentia;3021;nome do arquivo;03021_Attende-Domine
+97;Audi benigne Conditor;Hymnus;De Poenitentia;1830;nome do arquivo;01830_Audi-benigne-Conditor
+98;Domine ne in ira tua;Responsorium;De Poenitentia;4036;nome do arquivo;04036_Domine-ne-in-ira-tua
+99;Domine non secundum;Tractus;De Poenitentia;3975;nome do arquivo;03975_Domine-non-secundum
+100;Ego dixi Domine I;Responsorium breve;De Poenitentia;3970;nome do arquivo;03970_Ego-dixi-Domine-I
+101;Ego dixi Domine II;Responsorium breve;De Poenitentia;3971;nome do arquivo;03971_Ego-dixi-Domine-II
+102;Exaudi nos Domine;Varia;De Poenitentia;3974;nome do arquivo;03974_Exaudi-nos-Domine
+103;In hoc cognovi;Responsorium breve;De Poenitentia;4080;nome do arquivo;04080_In-hoc-cognovi
+104;In monte olivis;Hymnus;De Poenitentia;4098;nome do arquivo;04098_In-monte-olivis
+105;Media vita;Responsorium;De Poenitentia;3973;nome do arquivo;03973_Media-vita
+106;Miserere (Ps 50);Psalmus;De Poenitentia;;chant-tools sim=0.12 (cand 729);miserere
+107;Miserere et parce;Supplicatio;De Poenitentia;18253;nome do arquivo;18253_Miserere-et-parce
+108;Parce Domine;Antiphona;De Poenitentia;3038;nome do arquivo;03038_Parce-Domine
+109;Vadis propitiator;Responsorium;De Poenitentia;4093;nome do arquivo;04093_Vadis-propitiator
+110;Vexilla Regis (Exaltatio Sanctæ Crucis);Hymnus;De Poenitentia;10579;nome do arquivo;10579_Vexilla-Regis-Exaltatio-Sanctae-Crucis
+111;Vexilla Regis prodeunt (tempore passionis);Hymnus;De Poenitentia;2120;nome do arquivo;02120_Vexilla-Regis-prodeunt-tempore-passionis
+112;Ad regias Agni dapes;Hymnus;De Tempore Paschali;2932;nome do arquivo;02932_Ad-regias-Agni-dapes
+113;Æterne Rex altissime;Hymnus;De Tempore Paschali;2092;nome do arquivo;02092_Aeterne-Rex-altissime
+114;Alleluia Lapis revolutus;Canticum;De Tempore Paschali;3977;nome do arquivo;03977_Alleluia-Lapis-revolutus
+115;Christus resurgens;Responsorium;De Tempore Paschali;15175;nome do arquivo;15175_Christus-resurgens
+116;Ecce vicit leo;Responsorium;De Tempore Paschali;4037;nome do arquivo;04037_Ecce-vicit-leo
+117;Ego sum Alpha;Antiphona;De Tempore Paschali;3976;nome do arquivo;03976_Ego-sum-Alpha
+118;Exsultemus et laetemur;Varia;De Tempore Paschali;18749;nome do arquivo;18749_Exsultemus-et-laetemur
+119;Jam morte victor;Hymnus;De Tempore Paschali;4099;nome do arquivo;04099_Jam-morte-victor
+120;Jesu nostra redemptio;Hymnus;De Tempore Paschali;1227;nome do arquivo;01227_Jesu-nostra-redemptio
+121;O filii et filiae;Hymnus;De Tempore Paschali;3031;nome do arquivo;03031_O-filii-et-filiae
+122;Optatus votis omnium;Hymnus;De Tempore Paschali;19271;nome do arquivo;19271_Optatus-votis-omnium
+123;Salutis humanæ Sator;Hymnus;De Tempore Paschali;2828;nome do arquivo;02828_Salutis-humanae-Sator
+124;Salve dies dierum gloria;Sequentia;De Tempore Paschali;10043;nome do arquivo;10043_Salve-dies-dierum-gloria
+125;Salve festa dies;Hymnus;De Tempore Paschali;8241;nome do arquivo;08241_Salve-festa-dies
+126;Beata nobis;Hymnus;De Spiritu Sancto;3979;nome do arquivo;03979_Beata-nobis
+127;Qui procedis;Sequentia;De Spiritu Sancto;18751;nome do arquivo;18751_Qui-procedis
+128;Veni Creator Spiritus;Hymnus;De Spiritu Sancto;2923;nome do arquivo;02923_Veni-Creator-Spiritus
+129;Veni Sancte Spiritus reple;Varia;De Spiritu Sancto;3978;nome do arquivo;03978_Veni-Sancte-Spiritus-reple
+130;Adesto sancta Trinitas;Hymnus;De Sanctissima Trinitate;3981;nome do arquivo;03981_Adesto-sancta-Trinitas
+131;Benedicta sit sancta;Antiphona;De Sanctissima Trinitate;8268;nome do arquivo;08268_Benedicta-sit-sancta
+132;Duo Seraphim;Responsorium;De Sanctissima Trinitate;3980;nome do arquivo;03980_Duo-Seraphim
+133;Lucis Creator optime;Hymnus;De Sanctissima Trinitate;2014;nome do arquivo;02014_Lucis-Creator-optime
+134;Lucis Creator optime (alter tonus I);Hymnus;De Sanctissima Trinitate;2432;nome do arquivo;02432_Lucis-Creator-optime-another-chant-ad-libitum
+135;Lucis Creator optime (alter tonus II);Hymnus;De Sanctissima Trinitate;2095;nome do arquivo;02095_Lucis-Creator-optime-another-chant
+136;Te sanctum Dominum;Responsorium;De Sanctissima Trinitate;3982;nome do arquivo;03982_Te-sanctum-Dominum
+137;Auctor beate saeculi;Hymnus;De Sacratissimo Corde Jesu;3988;nome do arquivo;03988_Auctor-beate-saeculi
+138;Cor arca legem continens;Hymnus;De Sacratissimo Corde Jesu;2391;nome do arquivo;02391_Cor-arca-legem-continens
+139;Cor arca legem continens (alter tonus);Hymnus;De Sacratissimo Corde Jesu;8129;nome do arquivo;08129_Cor-arca-legem-continens-another-chant
+140;Cor Jesu amantissimum;Antiphona;De Sacratissimo Corde Jesu;15606;nome do arquivo;15606_Cor-Jesu-amantissimum
+141;Cor Jesu caritatis I;Varia;De Sacratissimo Corde Jesu;3987;nome do arquivo;03987_Cor-Jesu-caritatis-I
+142;Cor Jesu caritatis II;Varia;De Sacratissimo Corde Jesu;3986;nome do arquivo;03986_Cor-Jesu-caritatis-II
+143;Cor Jesu sacratissimum I;Antiphona;De Sacratissimo Corde Jesu;3993;nome do arquivo;03993_Cor-Jesu-sacratissimum-I
+144;Cor Jesu sacratissimum II;Antiphona;De Sacratissimo Corde Jesu;4008;nome do arquivo;04008_Cor-Jesu-sacratissimum-II
+145;En ut superba;Hymnus;De Sacratissimo Corde Jesu;2335;nome do arquivo;02335_En-ut-superba
+146;O quantum in Cruce;Varia;De Sacratissimo Corde Jesu;3989;nome do arquivo;03989_O-quantum-in-Cruce
+147;Salvete, Christi vulnera;Hymnus;De Sacratissimo Corde Jesu;15681;nome do arquivo;15681_Salvete,-Christi-vulnera
+148;Sicut dilexit me;Responsorium;De Sacratissimo Corde Jesu;3991;nome do arquivo;03991_Sicut-dilexit-me
+149;Summi Parentis Filio;Hymnus;De Sacratissimo Corde Jesu;3990;nome do arquivo;03990_Summi-Parentis-Filio
+150;Christus Vincit;Varia;De Christo Rege;;chant-tools sim=0.22 (cand 2588);christus_vincit
+151;Te sæculorum Principem;Hymnus;De Christo Rege;2654;nome do arquivo;02654_Te-saeculorum-Principem
+152;Vexilla Christus;Hymnus;De Christo Rege;2588;nome do arquivo;02588_Vexilla-Christus
+153;Domine quando veneris;Responsorium;Pro Defunctis;;chant-tools sim=0.20 (cand 383);re_domine_quando_veneris_solesmes
+154;In paradisum;Antiphona;Pro Defunctis;517;nome do arquivo;00517_In-paradisum
+155;Libera me Domine;Responsorium;Pro Defunctis;376;chant-tools sim=0.99 (cand 376);re_libera_me_solesmes
+156;Peccantem me;Responsorium;Pro Defunctis;;chant-tools sim=0.00 (cand None);re_peccantem_me_solesmes
+157;Qui Lazarum;Responsorium;Pro Defunctis;;chant-tools sim=0.00 (cand None);re_qui_lazarum_solesmes
+158;Subvenite;Responsorium;Pro Defunctis;;chant-tools sim=0.00 (cand None);re_subvenite_solesmes
+159;Alma Redemptoris;Antiphona;De Beata Maria Virgine;2238;chant-tools sim=0.96 (cand 2238);an--alma_redemptoris--solesmes_1961_1
+160;Alma Redemptoris (monasticum);Antiphona;De Beata Maria Virgine;8146;nome do arquivo;08146_Alma-Redemptoris-monasticum
+161;Alma Redemptoris (tonus simplex);Antiphona;De Beata Maria Virgine;1851;chant-tools sim=0.95 (cand 1851);an--alma_redemptoris__simple_tone_--solesmes_1961_1
+162;Angelus Domini nuntiavit (Ant.);Antiphona;De Beata Maria Virgine;3328;nome do arquivo;03328_Angelus-Domini-nuntiavit_Ant._
+163;Angelus Domini nuntiavit (Resp. Br. tonus solemnis);Responsorium breve;De Beata Maria Virgine;4039;nome do arquivo;04039_Angelus-Domini-nuntiavit_Resp.-Br.-tonus-solemnis_
+164;Ascendit Christus;Antiphona;De Beata Maria Virgine;4091;nome do arquivo;04091_Ascendit-Christus
+165;Assumpta est Maria;Antiphona;De Beata Maria Virgine;3331;nome do arquivo;03331_Assumpta-est-Maria
+166;Ave Maria;Responsorium breve;De Beata Maria Virgine;9492;nome do arquivo;09492_Ave-Maria
+167;Ave Maria (R. Br.);Responsorium breve;De Beata Maria Virgine;4038;nome do arquivo;04038_Ave-Maria_R.-Br._
+168;Ave Maria (R. Br. Tonus Solemnis T.P.);Responsorium breve;De Beata Maria Virgine;4061;nome do arquivo;04061_Ave-Maria_R.-Br.-Tonus-Solemnis-T.P._
+169;Ave Maria (Salutatio Angelica);Varia;De Beata Maria Virgine;1860;nome do arquivo;01860_Ave-Maria-Salutatio-Angelica
+170;Ave Maria... virgo serena;Sequentia;De Beata Maria Virgine;4627;nome do arquivo;04627_Ave-Maria...-virgo-serena
+171;Ave Maris Stella;Hymnus;De Beata Maria Virgine;9733;nome do arquivo;09733_Ave-Maris-Stella
+172;Ave maris stella (alter tonus I);Hymnus;De Beata Maria Virgine;2563;nome do arquivo;02563_Ave-maris-stella-another-chant
+173;Ave maris stella (alter tonus II);Hymnus;De Beata Maria Virgine;1900;nome do arquivo;01900_Ave-maris-stella-another-chant-2
+174;Ave maris stella (in sollemnitatis);Hymnus;De Beata Maria Virgine;2232;nome do arquivo;02232_Ave-maris-stella-in-sollemnitatis
+175;Ave mundi spes Maria;Sequentia;De Beata Maria Virgine;4689;nome do arquivo;04689_Ave-mundi-spes-Maria
+176;Ave Regina caelorum;Antiphona;De Beata Maria Virgine;2602;chant-tools sim=1.00 (cand 2602);an--ave_regina_caelorum--solesmes_1961
+177;Ave Regina cælorum (monasticum);Antiphona;De Beata Maria Virgine;3300;nome do arquivo;03300_Ave-Regina-caelorum-monasticum
+178;Ave Regina caelorum (tonus simplex);Antiphona;De Beata Maria Virgine;2153;chant-tools sim=1.00 (cand 2153);an--ave_regina_caelorum_(simple_tone)--solesmes
+179;Beata Dei Genitrix;Antiphona;De Beata Maria Virgine;18439;nome do arquivo;18439_Beata-Dei-Genitrix
+180;Beata es Virgo Maria quae (Ant);Antiphona;De Beata Maria Virgine;4081;nome do arquivo;04081_Beata-es-Virgo-Maria-quae_Ant_
+181;Beata es Virgo Maria quae (Resp);Responsorium;De Beata Maria Virgine;4040;nome do arquivo;04040_Beata-es-Virgo-Maria-quae_Resp_
+182;Beata es Virgo Maria quae (Resp. sine Gloria Patri);Responsorium;De Beata Maria Virgine;16735;nome do arquivo;16735_Beata-es-Virgo-Maria-quae_Resp-w-o-Gloria-Patri_
+183;Caelestis aulae nuntius;Hymnus;De Beata Maria Virgine;2615;nome do arquivo;02615_Caelestis-aulae-nuntius
+184;Candida Virginitas;Responsorium;De Beata Maria Virgine;4063;nome do arquivo;04063_Candida-Virginitas
+185;Concordi laetitia;Hymnus;De Beata Maria Virgine;3322;nome do arquivo;03322_Concordi-laetitia
+186;Defecerunt;Responsorium breve;De Beata Maria Virgine;4089;nome do arquivo;04089_Defecerunt
+187;Descendit de caelis;Responsorium;De Beata Maria Virgine;4176;nome do arquivo;04176_Descendit-de-caelis
+188;Exaltata est gloriosa;Antiphona;De Beata Maria Virgine;4100;nome do arquivo;04100_Exaltata-est-gloriosa
+189;Exaltata est Virgo Maria;Antiphona;De Beata Maria Virgine;3333;nome do arquivo;03333_Exaltata-est-Virgo-Maria
+190;Fasciculus myrrhae;Responsorium breve;De Beata Maria Virgine;4090;nome do arquivo;04090_Fasciculus-myrrhae
+191;Flos Carmeli;Sequentia;De Beata Maria Virgine;8418;chant-tools sim=1.00 (cand 8418);se--flos_carmeli--solesmes
+192;Gaude Dei Genitrix;Antiphona;De Beata Maria Virgine;7258;nome do arquivo;07258_Gaude-Dei-Genitrix
+193;Genuit puerpera regem;Antiphona;De Beata Maria Virgine;12539;nome do arquivo;12539_Genuit-puerpera-regem
+194;Immaculatam Conceptionem;Antiphona;De Beata Maria Virgine;4079;nome do arquivo;04079_Immaculatam-Conceptionem
+195;Intravit Maria;Antiphona;De Beata Maria Virgine;1994;nome do arquivo;01994_Intravit-Maria
+196;Inviolata;Sequentia;De Beata Maria Virgine;3027;nome do arquivo;03027_Inviolata
+197;Laetare Virgo Mater;Antiphona;De Beata Maria Virgine;12443;nome do arquivo;12443_Laetare-Virgo-Mater
+198;Maria Mater gratiae;Hymnus;De Beata Maria Virgine;3030;nome do arquivo;03030_Maria-Mater-gratiae
+199;Maria Virgo semper;Antiphona;De Beata Maria Virgine;4092;nome do arquivo;04092_Maria-Virgo-semper
+200;Mater Christi;Antiphona;De Beata Maria Virgine;4064;nome do arquivo;04064_Mater-Christi
+201;Memorare;Varia;De Beata Maria Virgine;4066;nome do arquivo;04066_Memorare
+202;Mittit ad Virginem;Sequentia;De Beata Maria Virgine;4177;nome do arquivo;04177_Mittit-ad-Virginem
+203;Non invenientes Jesum;Antiphona;De Beata Maria Virgine;12172;nome do arquivo;12172_Non-invenientes-Jesum
+204;O gloriosa Dei Genitrix;Antiphona;De Beata Maria Virgine;4067;nome do arquivo;04067_O-gloriosa-Dei-Genitrix
+205;O gloriosa virginum;Hymnus;De Beata Maria Virgine;2885;nome do arquivo;02885_O-gloriosa-virginum
+206;O mira res;Antiphona;De Beata Maria Virgine;4082;nome do arquivo;04082_O-mira-res
+207;O mundi Domina;Antiphona;De Beata Maria Virgine;4083;nome do arquivo;04083_O-mundi-Domina
+208;O quam glorifica;Hymnus;De Beata Maria Virgine;4073;nome do arquivo;04073_O-quam-glorifica
+209;O quot undis lacrimarum;Hymnus;De Beata Maria Virgine;4095;nome do arquivo;04095_O-quot-undis-lacrimarum
+210;O Virgo Maria;Antiphona;De Beata Maria Virgine;4068;nome do arquivo;04068_O-Virgo-Maria
+211;O Virgo virginum;Antiphona;De Beata Maria Virgine;8242;nome do arquivo;08242_O-Virgo-virginum
+212;Omni die dic Mariæ;Prosa;De Beata Maria Virgine;17038;nome do arquivo;17038_Omni-die-dic-Mari_U00e6
+213;Omnis expertem;Hymnus;De Beata Maria Virgine;4088;nome do arquivo;04088_Omnis-expertem
+214;Paradisi portae;Canticum;De Beata Maria Virgine;18046;nome do arquivo;18046_Paradisi-portae
+215;Quem terra pontus sidera;Hymnus;De Beata Maria Virgine;4062;nome do arquivo;04062_Quem-terra-pontus-sidera
+216;Regina caeli;Antiphona;De Beata Maria Virgine;18441;nome do arquivo;18441_Regina-caeli
+217;Regina cæli (monasticum);Antiphona;De Beata Maria Virgine;3301;nome do arquivo;03301_Regina-caeli-monasticum
+218;Regina caeli (tonus simplex);Antiphona;De Beata Maria Virgine;;chant-tools sim=0.00 (cand None);an--regina_caeli--solesmes_1
+219;Salve Mater;Varia;De Beata Maria Virgine;3013;nome do arquivo;03013_Salve-Mater
+220;Salve Regina;Antiphona;De Beata Maria Virgine;2715;chant-tools sim=0.99 (cand 2715);an--salve_regina--solesmes_1961_1
+221;Salve Regina (monasticum);Antiphona;De Beata Maria Virgine;3299;nome do arquivo;03299_Salve-Regina-monasticum
+222;Salve Regina (tonus simplex);Antiphona;De Beata Maria Virgine;2435;chant-tools sim=0.93 (cand 2435);an--salve_regina__simple_tone_--solesmes_1
+223;Salve Virginale;Responsorium;De Beata Maria Virgine;4070;nome do arquivo;04070_Salve-Virginale
+224;Salve Virgo singularis;Varia;De Beata Maria Virgine;4084;nome do arquivo;04084_Salve-Virgo-singularis
+225;Sancta et immaculata;Responsorium;De Beata Maria Virgine;3189;nome do arquivo;03189_Sancta-et-immaculata
+226;Sancta Maria virginum;Antiphona;De Beata Maria Virgine;4071;nome do arquivo;04071_Sancta-Maria-virginum
+227;Solem justitiae;Responsorium;De Beata Maria Virgine;4075;nome do arquivo;04075_Solem-justitiae
+228;Stabat Mater;Sequentia;De Beata Maria Virgine;681;nome do arquivo;00681_Stabat-Mater
+229;Stabat Mater (tonus simplex);Hymnus;De Beata Maria Virgine;2163;nome do arquivo;02163_Stabat-Mater-simple
+230;Stella cæli;Varia;De Beata Maria Virgine;7366;nome do arquivo;07366_Stella-caeli
+231;Stirps Jesse;Responsorium;De Beata Maria Virgine;4087;nome do arquivo;04087_Stirps-Jesse
+232;Sub tuum praesidium;Antiphona;De Beata Maria Virgine;2064;nome do arquivo;02064_Sub-tuum-praesidium
+233;Summae Deus clementiae septem;Hymnus;De Beata Maria Virgine;4094;nome do arquivo;04094_Summae-Deus-clementiae-septem
+234;Super salutem;Responsorium;De Beata Maria Virgine;4096;nome do arquivo;04096_Super-salutem
+235;Te gestientem gaudiis;Hymnus;De Beata Maria Virgine;2698;nome do arquivo;02698_Te-gestientem-gaudiis
+236;Tota pulchra es amica mea;Antiphona;De Beata Maria Virgine;4078;nome do arquivo;04078_Tota-pulchra-es-amica-mea
+237;Tota pulchra es Maria;Varia;De Beata Maria Virgine;7556;chant-tools sim=1.00 (cand 7556);va--tota_pulchra_es_maria_--solesmes
+238;Verbum bonum et suave;Sequentia;De Beata Maria Virgine;4086;nome do arquivo;04086_Verbum-bonum-et-suave
+239;Virginitas caelum;Responsorium;De Beata Maria Virgine;4074;nome do arquivo;04074_Virginitas-caelum
+240;Virgo Dei Genitrix;Antiphona;De Beata Maria Virgine;18440;nome do arquivo;18440_Virgo-Dei-Genitrix
+241;Virgo Dei Genitrix;Hymnus;De Beata Maria Virgine;3320;nome do arquivo;03320_Virgo-Dei-Genitrix
+242;Virgo Maria;Antiphona;De Beata Maria Virgine;18442;nome do arquivo;18442_Virgo-Maria
+243;Virgo Maria;Antiphona;De Beata Maria Virgine;4077;nome do arquivo;04077_Virgo-Maria
+244;Virgo parens Christi;Responsorium;De Beata Maria Virgine;4072;nome do arquivo;04072_Virgo-parens-Christi
+245;Caelitum Joseph decus;Hymnus;De Sancto Joseph;4044;nome do arquivo;04044_Caelitum-Joseph-decus
+246;Constituit eum;Responsorium breve;De Sancto Joseph;4043;nome do arquivo;04043_Constituit-eum
+247;Ecce Angelus Domini;Antiphona;De Sancto Joseph;4050;nome do arquivo;04050_Ecce-Angelus-Domini
+248;Fidelis servus et prudens (Resp.);Responsorium;De Sancto Joseph;4053;nome do arquivo;04053_Fidelis-servus-et-prudens_Resp._
+249;Gaude Joseph;Varia;De Sancto Joseph;;chant-tools sim=0.00 (cand None);gaude_joseph_solesmes
+250;Invocavi Dominum;Responsorium breve;De Sancto Joseph;4042;nome do arquivo;04042_Invocavi-Dominum
+251;Iste Confessor patriarcha;Hymnus;De Sancto Joseph;4048;nome do arquivo;04048_Iste-Confessor-patriarcha
+252;Iste quem laeti;Hymnus;De Sancto Joseph;7849;nome do arquivo;07849_Iste-quem-laeti
+253;Jam laetus moriar;Responsorium;De Sancto Joseph;4045;nome do arquivo;04045_Jam-laetus-moriar
+254;Laetare alma mater;Antiphona;De Sancto Joseph;4051;nome do arquivo;04051_Laetare-alma-mater
+255;Laeto cantu;Sequentia;De Sancto Joseph;4049;nome do arquivo;04049_Laeto-cantu
+256;Laudemus Deum;Antiphona;De Sancto Joseph;4052;nome do arquivo;04052_Laudemus-Deum
+257;O felicem virum;Antiphona;De Sancto Joseph;4047;nome do arquivo;04047_O-felicem-virum
+258;Te Joseph celebrent;Hymnus;De Sancto Joseph;2235;chant-tools sim=1.00 (cand 2235);hy--te_joseph_celebrent--solesmes_1
+259;Inter natos mulierum I;Responsorium breve;De Sancto Joanne Baptista;4055;nome do arquivo;04055_Inter-natos-mulierum-I
+260;Inter natos mulierum II;Responsorium breve;De Sancto Joanne Baptista;4056;nome do arquivo;04056_Inter-natos-mulierum-II
+261;O nimis felix;Hymnus;De Sancto Joanne Baptista;4057;nome do arquivo;04057_O-nimis-felix
+262;Praecursor Domini;Responsorium;De Sancto Joanne Baptista;4058;nome do arquivo;04058_Praecursor-Domini
+263;Quis olim;Hymnus;De Sancto Joanne Baptista;4054;nome do arquivo;04054_Quis-olim
+264;Ut queant laxis;Hymnus;De Sancto Joanne Baptista;2539;nome do arquivo;02539_Ut-queant-laxis
+265;Beate Pastor Petre;Hymnus;De Sanctis Apostolis;1988;nome do arquivo;01988_Beate-Pastor-Petre
+266;Exsultet caelum laudibus;Hymnus;De Sanctis Apostolis;;chant-tools sim=0.11 (cand 1001);Exsultet_caelum_laudibus_solesmes
+267;Hodie illuxit;Antiphona;De Sanctis Apostolis;4059;nome do arquivo;04059_Hodie-illuxit
+268;O gloriosi Apostoli;Antiphona;De Sanctis Apostolis;4029;nome do arquivo;04029_O-gloriosi-Apostoli
+269;Salve turba duodena;Sequentia;De Sanctis Apostolis;4028;nome do arquivo;04028_Salve-turba-duodena
+270;Christe sanctorum;Hymnus;De Sanctis Angelis;;chant-tools sim=0.00 (cand None);hy_christe_sanctorum_solesmes
+271;Custodes hominum;Hymnus;De Sanctis Angelis;2320;nome do arquivo;02320_Custodes-hominum
+272;Sancte Michæl Archangele;Varia;De Sanctis Angelis;16169;nome do arquivo;16169_Sancte-Michael-Archangele
+273;Tibi Christe splendor Patris;Hymnus;De Sanctis Angelis;;chant-tools sim=0.00 (cand None);Tibi_christe_splendor_patris_solesmes
+274;Sequentia S. Joannis M. Vianney;Sequentia;De Sanctis;;chant-tools sim=0.12 (cand 1098);sequentia_vianney_pothier_alterada
+275;Oremus pro Antistite;Varia;Pro Summo Pontifice;8152;nome do arquivo;08152_Oremus-pro-Antistite
+276;Oremus pro Pontifice;Varia;Pro Summo Pontifice;3033;nome do arquivo;03033_Oremus-pro-Pontifice
+277;Oremus pro Pontifice (Cantus II);Varia;Pro Summo Pontifice;19844;nome do arquivo;19844_Oremus-pro-Pontifice_Cantus-II_
+278;Oremus pro Pontifice (cantus III);Varia;Pro Summo Pontifice;18296;nome do arquivo;18296_Oremus-pro-Pontifice_cantus-III_
+279;Oremus pro Pontifice (Cantus IV);Varia;Pro Summo Pontifice;19845;nome do arquivo;19845_Oremus-pro-Pontifice_Cantus-IV_
+280;Tu es Pastor ovium;Antiphona;Pro Summo Pontifice;2717;nome do arquivo;02717_Tu-es-Pastor-ovium
+281;Tu es Petrus (Antiphona);Antiphona;Pro Summo Pontifice;1950;nome do arquivo;01950_Tu-es-Petrus_Antiphona_
+282;Da pacem Domine;Varia;Pro Pace;2089;nome do arquivo;02089_Da-pacem-Domine
+283;Deus omnium;Antiphona;Pro Pace;4033;nome do arquivo;04033_Deus-omnium
+284;Pacem tuam;Antiphona;Pro Pace;4032;nome do arquivo;04032_Pacem-tuam
+285;Tua est potentia;Antiphona;Pro Pace;2161;nome do arquivo;02161_Tua-est-potentia
+286;Te Deum (sec. mor. Rom.);Hymnus;Te Deum;36;nome do arquivo;00036_Te-Deum-sec-mor-Rom
+287;Te Deum (tonus simplex);Hymnus;Te Deum;2305;nome do arquivo;02305_Te-Deum_Simple-tone_
+288;Te Deum (tonus solemnis);Hymnus;Te Deum;2809;nome do arquivo;02809_Te-Deum_Solemn-tone_

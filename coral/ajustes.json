@@ -1,0 +1,17 @@
+{
+  "nomes": {
+    "9732": "Audi benigne Conditor (Antiphonale monasticum)",
+    "3962": "Ave verum (Cantus selecti)",
+    "4057": "O nimis felix (Cantus selecti)",
+    "4020": "O sacrum convivium (Cantus selecti)",
+    "3335": "O salutaris Hostia I (Cantus selecti)",
+    "3337": "O salutaris Hostia III (Cantus selecti)",
+    "4088": "Omnis expertem (Cantus selecti)",
+    "18441": "Regina caeli (Cantus selecti)",
+    "3978": "Veni Sancte Spiritus reple (Cantus selecti)",
+    "18440": "Virgo Dei Genitrix (antiphona)"
+  },
+  "omitir": {
+    "18442": "igual ao 4077 (Virgo Maria) no GregoBase"
+  }
+}

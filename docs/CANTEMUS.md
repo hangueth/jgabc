@@ -21,6 +21,7 @@ de bordo (`DIARIO-DE-BORDO.md`, na pasta do projeto, fora do repositório).
 1. [Visão geral do projeto](#1-visão-geral-do-projeto)
 2. [Como o Chant Tools funciona por dentro](#2-como-o-chant-tools-funciona-por-dentro)
 3. [Funcionalidade: cantos ad libitum adicionados](#3-funcionalidade-cantos-ad-libitum-adicionados)
+3b. [Funcionalidade: lista do coral (cantos de fábrica)](#3b-funcionalidade-lista-do-coral-cantos-de-fábrica)
 4. [Funcionalidade: vários cantos por ad libitum (menus vazios)](#4-funcionalidade-vários-cantos-por-ad-libitum-menus-vazios)
 5. [Funcionalidade: My chants (biblioteca pessoal)](#5-funcionalidade-my-chants-biblioteca-pessoal)
 6. [Funcionalidade: endereço próprio e links do app](#6-funcionalidade-endereço-próprio-e-links-do-app)
@@ -190,6 +191,52 @@ GregoBase no ar; Node.js; `npm install` feito na pasta `jgabc`.
 ### Limitações
 - Rodar o script baixa **todos** os ~1.750 cantos (alguns minutos) e pode trazer correções
   que o GregoBase tenha feito em cantos antigos. Confira o `git diff` antes do commit.
+
+---
+
+## 3b. Funcionalidade: lista do coral (cantos de fábrica)
+
+**Branch:** `lista-do-coral` (juntado ao `cantemus`; **nunca vai para o Benjamin**).
+
+### Por quê
+Os coralistas com iPhone usam o site no Safari, que apaga os dados dos sites (onde o My chants
+guarda os cantos) depois de uns 7 dias sem visita. Com a lista **dentro do site e do app**, os
+cantos estão sempre lá, para todos, sem importar nada.
+
+### O que faz
+Os cantos da lista do coro aparecem nos menus ad libitum **junto com os oficiais**, em ordem
+alfabética e **sem `*`** (não são do My chants). Os que já eram oficiais continuam como estavam.
+
+### Arquivos
+| Arquivo | Papel |
+|---|---|
+| `coral/lista-do-coral.csv` | A lista do coro (Cantus selecti): `nº;título;tipo;seção;id_gregobase;...`. O nome do menu vem do **título** |
+| `coral/lista-do-coral.mychants` | Exportação do My chants do usuário; entram os cantos que não estão no CSV |
+| `coral/ajustes.json` | `nomes`: outro nome no menu (ex.: distinguir duas versões); `omitir`: deixar um canto de fora (ex.: cópia de outro) |
+| `coral/issues.txt` | Gerado: palavras duvidosas nas partituras (quase todas elisões de hinos, normais) |
+| `download-coral.js` | Baixa do GregoBase os cantos que faltam, trata cada um como o `download-gabc.js` trata os oficiais e gera o `coralChants.js` |
+| `coralChants.js` | Gerado: `coralChants = [{name, id}]` e a linha que os junta ao `miscChants` |
+| `gabc/<id>.gabc` | As partituras novas |
+| `propers.html` | Uma linha: `<script src="coralChants.js">`, logo depois do `miscChants.js` |
+
+### Como atualizar a lista
+1. Trocar `coral/lista-do-coral.csv` e/ou `coral/lista-do-coral.mychants` (no branch `lista-do-coral`).
+2. `node download-coral.js` (só baixa o que falta; `--all` baixa tudo de novo).
+3. Conferir nomes repetidos no menu (duas versões com o mesmo nome) e acertar em `ajustes.json`.
+4. Commit no `lista-do-coral`, juntar ao `cantemus` e depois ao `cantemus-app` (seção 9).
+
+### Cuidados
+- Cantos que o Benjamin já baixa para o Próprio (lista `ids` do `download-gabc.js`, ex.: 8268,
+  376) **não são baixados de novo**: o arquivo dele fica, só entra o nome no menu.
+- Ao trazer atualizações do Benjamin: se ele oficializar um canto da lista, o `miscChants` terá o
+  mesmo ID duas vezes; rodar `node download-coral.js` de novo resolve (ele pula os oficiais).
+- O `download-gabc.js` do Benjamin não conhece esses arquivos; se um dia ele apagar `gabc/` inteiro,
+  rodar o `download-coral.js` outra vez.
+- Ficaram de fora (sem ID no CSV): A solis ortus cardine (versão de 1961), Christus vincit, Domine quando
+  veneris, Peccantem me, Qui Lazarum, Subvenite, Regina caeli (tonus simplex), Exsultet caelum
+  laudibus, Christe sanctorum, Tibi Christe splendor Patris, Sequentia S. Joannis M. Vianney.
+  (Gaude Joseph e o Miserere vieram do `.mychants`.)
+- O 4095 (O quot undis lacrimarum) tem erro de digitação no GregoBase ("lácrimárum").
 
 ---
 
@@ -476,6 +523,10 @@ e `syncAdLibExtras`. **My chants depende dela** (não funciona sem ela).
   `clear-main.png` do Benjamin) e `faq`. Os ícones do Benjamin continuam em `icon/`.
 - **Release no GitHub:** tag `cantemus-v<versão>` (as tags sem prefixo, como `1.9.32`, são do
   Benjamin), título "Cantemus <versão>", com o APK de release assinado anexado.
+- **Atualizações pelo Obtainium** (desde 2026-12-01; README e página Sobre explicam): o app Obtainium lê os
+  Releases de `github.com/hangueth/jgabc` e avisa/instala a versão nova. Para isso continuar funcionando:
+  só publicar Releases do Cantemus no fork, sempre com **um** APK anexado, assinado com a chave definitiva e com
+  `version` maior no `config.xml`/`package.json`. O IzzyOnDroid foi descartado: recusa apps com código feito por IA.
 
 ---
 
