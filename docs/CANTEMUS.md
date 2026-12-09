@@ -23,6 +23,7 @@ de bordo (`DIARIO-DE-BORDO.md`, na pasta do projeto, fora do repositório).
 3. [Funcionalidade: cantos ad libitum adicionados](#3-funcionalidade-cantos-ad-libitum-adicionados)
 3b. [Funcionalidade: lista do coral (cantos de fábrica)](#3b-funcionalidade-lista-do-coral-cantos-de-fábrica)
 4. [Funcionalidade: vários cantos por ad libitum (menus vazios)](#4-funcionalidade-vários-cantos-por-ad-libitum-menus-vazios)
+4b. [Funcionalidade: busca nos menus ad libitum (lupa)](#4b-funcionalidade-busca-nos-menus-ad-libitum-lupa)
 5. [Funcionalidade: My chants (biblioteca pessoal)](#5-funcionalidade-my-chants-biblioteca-pessoal)
 6. [Funcionalidade: endereço próprio e links do app](#6-funcionalidade-endereço-próprio-e-links-do-app)
 7. [Funcionalidade: identidade do app (Cantemus)](#7-funcionalidade-identidade-do-app-cantemus)
@@ -313,6 +314,38 @@ abrir um link ─► hashChanged() ─► syncAdLibExtras(hash) ─► recria os
 ### Limitações
 - Só existe nos 4 pontos originais; não dá para criar um ad libitum num lugar novo.
 - Não dá para arrastar e reordenar (só remover e escolher de novo onde se quer).
+
+---
+
+## 4b. Funcionalidade: busca nos menus ad libitum (lupa)
+
+**Branch:** `ad-libitum-busca` (sobre o `upstream/master`, para um dia oferecer ao Benjamin), juntado ao
+`cantemus` em 2026-12-09. Com a lista do coral o menu chegou a 307 opções, ruim de rolar no celular.
+
+### O que faz
+- Ao lado de cada menu ad libitum (inclusive os menus vazios) há uma **lupa**. Tocar nela troca o menu por um
+  campo de texto; ao digitar, aparece a lista dos cantos cujo nome tem **todas as palavras digitadas**, em
+  qualquer ordem, os que **começam** com elas primeiro.
+- Ignora acentos, `æ`/`ae`, `œ`/`oe` e `j`/`i` ("caeli" acha "Regina cæli"); acha palavras no meio do nome
+  ("salutaris" acha "O salutaris Hostia"); as O Antiphons são achadas pelo próprio nome ("adonai").
+- Escolher um canto da lista é o mesmo que escolhê-lo no menu: o campo fecha, o menu volta e tudo segue igual
+  (URL, menus vazios, PDF). Esc, a lupa de novo ou sair do campo vazio também trazem o menu de volta.
+- Quem prefere rolar continua usando o menu normalmente.
+
+### Como funciona
+- `propers.html`: no bloco `#divCustom` (o molde dos 4 ad libitum e dos extras), o `span.child-main` ganhou a
+  classe `ad-lib-main`, o botão `.ad-lib-search-toggle` e o campo `input.ad-lib-search` (escondido).
+- `propers.js`, antes dos "Extra ad libitum chants": `normalizeAdLibSearch` (tira acentos etc.),
+  `getAdLibSearchItems($select)` (lê as opções **do próprio menu** na hora da busca: por isso entram os cantos
+  oficiais, os da lista do coral e os do My chants, com `*`), `closeAdLibSearch` e um `click` delegado
+  (`$(document).on`) na lupa, que liga o **autocomplete do jQuery UI** (o mesmo da Missa "Select each proper by
+  incipit") na primeira vez. Na escolha: `$select.val(id).change()`.
+- `propers.css`: lupa e menu na mesma linha (`inline-flex`); lista com altura máxima de meia tela.
+- Só no Cantemus: a opção "+ Add a chant from GregoBase…" (`addMyChantValue`) fica fora da busca; a dica do
+  campo e da lupa estão no dicionário `pt-BR`.
+
+### Limitações
+- Busca só no nome do canto (não no texto inteiro).
 
 ---
 

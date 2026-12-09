@@ -84,6 +84,8 @@ I18n.add('pt-BR', {
   "Verses": "Versículos",
   "Check this box to use the solemn psalm tone.": "Marque para usar o tom solene do salmo.",
   "Select ad lib. chant": "Escolha um canto ad libitum",
+  "Search the ad libitum chants": "Buscar nos cantos ad libitum",
+  "Search ad lib. chants": "Buscar canto ad libitum",
   "+ Add a chant from GregoBase…": "+ Adicionar um canto do GregoBase…",
   "No Asperges": "Sem Asperges",
   "No Kyrie": "Sem Kyrie",
