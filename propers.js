@@ -3644,6 +3644,62 @@ $(function(){
     addToHash(part, $(this.options[this.selectedIndex]).attr('default')? false : this.value);
     updatePart(part, this.options[this.selectedIndex].innerText);
   });
+  // Search in the ad libitum menus: the magnifying glass next to each menu opens a field in its place; typing lists the
+  // menu's chants whose names have all the words typed (ignoring accents, æ/ae, œ/oe and j/i, and with an O Antiphon also
+  // found by its own name), the ones that begin with them first; choosing one selects it in the menu, as if chosen there.
+  // The items come from the menu itself when the user types, so the search follows whatever the menu has.
+  var normalizeAdLibSearch = function(s) {
+    s = s.toLowerCase().replace(/æ|ǽ/g, 'ae').replace(/œ/g, 'oe');
+    if(s.normalize) s = s.normalize('NFD');
+    return s.replace(/[\u0300-\u036f]/g, '').replace(/j/g, 'i');
+  };
+  var getAdLibSearchItems = function($select) {
+    return $select.find('option').filter(function() { return this.value && !this.disabled; }).map(function() {
+      var label = $(this).text(),
+          group = $(this).parent('optgroup').attr('label') || '';
+      return {label: label, value: label, id: this.value, name: normalizeAdLibSearch(label), text: normalizeAdLibSearch(group + ' ' + label)};
+    }).toArray();
+  };
+  var closeAdLibSearch = function($input) {
+    if($input.data('ui-autocomplete')) $input.autocomplete('close');
+    $input.val('').hide().siblings('select').show();
+  };
+  $(document).on('click', '.ad-lib-search-toggle', function(e) {
+    e.preventDefault();
+    var $input = $(this).siblings('.ad-lib-search');
+    if($input.is(':visible')) return closeAdLibSearch($input);
+    if(!$input.data('ui-autocomplete')) {
+      $input.autocomplete({
+        minLength: 1,
+        delay: 100,
+        source: function(request, response) {
+          var words = normalizeAdLibSearch(request.term).split(/[^a-z0-9]+/).filter(function(w) { return w; }),
+              term = words.join(' '),
+              items = getAdLibSearchItems($input.siblings('select')).filter(function(item) {
+                return words.every(function(w) { return item.text.indexOf(w) >= 0; });
+              });
+          response(items.filter(function(item) { return item.name.indexOf(term) === 0; })
+            .concat(items.filter(function(item) { return item.name.indexOf(term) !== 0; })));
+        },
+        open: function() { $input.autocomplete('widget').addClass('ad-lib-search-menu'); },
+        // keep what was typed while moving through the list with the arrow keys
+        focus: function(event) { event.preventDefault(); },
+        select: function(event, ui) {
+          event.preventDefault();
+          var $select = $input.siblings('select');
+          closeAdLibSearch($input);
+          $select.val(ui.item.id).change();
+        }
+      }).on('keydown', function(e) {
+        if(e.which == 27) closeAdLibSearch($input);
+      }).on('blur', function() {
+        // leaving an empty field brings the menu back
+        if(!$input.val()) closeAdLibSearch($input);
+      });
+    }
+    $(this).siblings('select').hide();
+    $input.show().focus();
+  });
   // Extra ad libitum chants, so that several chants can be sung at one point of the Mass, e.g. at Communion.
   // Each of the four ad libitum chants starts as a single menu; once a chant is chosen, empty menus appear above and below it,
   // and choosing "Select ad lib. chant" in a menu removes it, merging the empty menus left next to each other into one.

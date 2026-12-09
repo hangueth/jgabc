@@ -451,3 +451,11 @@ syl.bold {
   .offertory-style-options .child-main { margin-bottom: 0; }
   #offertory-verse-options { margin-top: 4px; }
 }
+
+/* Search in the ad libitum menus (the magnifying glass next to each menu) */
+/* the magnifying glass stays on the same line as the menu, which takes the rest of the width */
+.ad-lib-main { display: inline-flex; align-items: center; max-width: 100%; }
+.ad-lib-main > select { min-width: 0; flex: 0 1 auto; }
+.ad-lib-search-toggle { margin-right: 4px; flex: none; }
+.ad-lib-search { width: 260px; min-width: 0; flex: 0 1 auto; font-size: 16px; padding: 1px 4px; }
+.ad-lib-search-menu { max-height: 50vh; overflow-y: auto; overflow-x: hidden; }
