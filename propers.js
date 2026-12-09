@@ -3682,7 +3682,8 @@ $(function(){
     return s.replace(/[\u0300-\u036f]/g, '').replace(/j/g, 'i');
   };
   var getAdLibSearchItems = function($select) {
-    return $select.find('option').filter(function() { return this.value && !this.disabled; }).map(function() {
+    // (in the Cantemus, without "+ Add a chant from GregoBase…", which is not a chant)
+    return $select.find('option').filter(function() { return this.value && !this.disabled && this.value != addMyChantValue; }).map(function() {
       var label = $(this).text(),
           group = $(this).parent('optgroup').attr('label') || '';
       return {label: label, value: label, id: this.value, name: normalizeAdLibSearch(label), text: normalizeAdLibSearch(group + ' ' + label)};
