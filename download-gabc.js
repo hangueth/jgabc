@@ -125,6 +125,7 @@ var write12999 = (gabc) => {
 
   fs.writeFileSync(path + '12999.gabc', gabc);
 }
+const rorateRepeat = /\(Z-?\)\s*$/, rorateCue = '<sp>R/</sp>. Roráte.( Z-)';
 let gabcParts = {};
 let writeGabcPart = (gabc, id, i) => {
   if (i > 1) {
@@ -148,10 +149,11 @@ var callbackOn = {
   "2209&elem=2": gabc => writeGabcPart(gabc, 2209, 2),
   "2209&elem=3": gabc => writeGabcPart(gabc, 2209, 3),
   "2719&elem=1": gabc => writeGabcPart(gabc, 2719, 1),
-  "2719&elem=2": gabc => writeGabcPart(gabc, 2719, 2),
-  "2719&elem=3": gabc => writeGabcPart(gabc, 2719, 3),
-  "2719&elem=4": gabc => writeGabcPart(gabc, 2719, 4),
-  "2719&elem=5": gabc => writeGabcPart(gabc, 2719, 5),
+  // GregoBase does not write the repeat of Rorate after each verse; adding it lets propers.js find the repetitur and keep it at the top
+  "2719&elem=2": gabc => writeGabcPart(gabc.replace(rorateRepeat, rorateCue), 2719, 2),
+  "2719&elem=3": gabc => writeGabcPart(gabc.replace(rorateRepeat, rorateCue), 2719, 3),
+  "2719&elem=4": gabc => writeGabcPart(gabc.replace(rorateRepeat, rorateCue), 2719, 4),
+  "2719&elem=5": gabc => writeGabcPart(gabc.replace(rorateRepeat, rorateCue), 2719, 5),
   "3031&elem=1": gabc => writeGabcPart(gabc, 3031, 1),
   "3031&elem=2": (gabc, header, content) => writeGabcPart(content, 3031, 2),
 }
