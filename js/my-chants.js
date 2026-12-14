@@ -1,12 +1,12 @@
 // My chants: the user's own library of ad libitum chants from GregoBase, kept on this device (localStorage) by GregoBase ID,
 // so that each choir can add the chants it sings without waiting for them to be added to the app.
 //
-// A chant is downloaded from GregoBase by its ID or link. GregoBase does not allow cross-origin requests (no CORS headers),
-// so the download only works in the app, through cordova-plugin-advanced-http, or if GregoBase ever allows them;
-// otherwise the user is asked to paste the chant's GABC, copied from its GregoBase page.
+// A chant is downloaded from GregoBase by its ID or link: in the app through cordova-plugin-advanced-http, and on the site
+// with fetch (GregoBase allows cross-origin requests since it moved to gregobase.net, in December 2026; the old
+// gregobase.selapa.net did not). If the download fails, the user is asked to paste the chant's GABC, copied from its page.
 var MyChants = (function() {
   var storageKey = 'myChants',
-      gregobase = 'https://gregobase.selapa.net/',
+      gregobase = 'https://gregobase.net/',
       listeners = [];
 
   // text in the user's language (js/i18n.js, if the page has it; the English text is the key), with each {name} replaced
@@ -61,14 +61,15 @@ var MyChants = (function() {
     listeners.push(f);
   }
 
-  // the GregoBase ID in an ID, a chant page link or a download link
+  // the GregoBase ID in an ID, a chant page link or a download link: gregobase.net/chant/3973 (and …/chant/3973/gabc),
+  // or the old gregobase.selapa.net/chant.php?id=3973
   function parseId(text) {
     text = String(text || '').trim();
-    var match = /^(\d+)$/.exec(text) || /[?&]id=(\d+)/.exec(text);
+    var match = /^(\d+)$/.exec(text) || /\/chant\/(\d+)/.exec(text) || /[?&]id=(\d+)/.exec(text);
     return match && match[1];
   }
   function chantUrl(id) {
-    return gregobase + 'chant.php?id=' + id;
+    return gregobase + 'chant/' + id;
   }
   function headerValue(gabc, key) {
     var header = gabc.slice(0, Math.max(0, gabc.indexOf('%%'))),
@@ -83,12 +84,16 @@ var MyChants = (function() {
     return typeof(gabc) == 'string'? gabc.replace(/<v>\s*\\(gresixstar|grestar|greheightstar|gredagger|grecross|grealtcross)\s*(?:\{\})?\s*<\/v>/g,
       function(match, name) { return gabcSymbols[name]; }) : gabc;
   }
-  // throws unless the text looks like a GABC score with a header; returns it with \n line ends and fixGabc applied
+  // throws unless the text looks like a GABC score with a header; returns it with \n line ends and fixGabc applied.
+  // gregobase.net begins each file with a comment line (the chant's address) and gives every score annotations;
+  // they're removed from the header, as Chant Tools' download-gabc.js does, so that the chant looks like the old ones.
   function checkGabc(gabc) {
     if(typeof(gabc) != 'string' || gabc.indexOf('%%') < 0 || !/\([^)]*\)/.test(gabc.slice(gabc.indexOf('%%')))) {
       throw new Error(/^\s*wrong id\s*$/i.test(gabc || '')? _('GregoBase has no chant with this ID.') : _("This isn't a GABC score."));
     }
-    return fixGabc(gabc.replace(/\r\n?/g, '\n'));
+    gabc = gabc.replace(/\r\n?/g, '\n');
+    var end = gabc.indexOf('%%');
+    return fixGabc(gabc.slice(0, end).replace(/^(?:%(?!%)|\s*annotation\s*:).*\n/gm, '') + gabc.slice(end));
   }
   // In the app, the plugin's "legacy" trust mode checks GregoBase's certificate with the app's network security config,
   // which adds Let's Encrypt's root certificates for Android 7.0 (its default mode reads only the phone's own ones).
@@ -99,23 +104,27 @@ var MyChants = (function() {
     });
   }
   function download(id) {
-    var url = gregobase + 'download.php?format=gabc&elem=1&id=' + id,
+    var url = gregobase + 'chant/' + id + '/gabc?elem=1',
         http = window.cordova && cordova.plugin && cordova.plugin.http;
     return (http? setTrustMode(http) : Promise.resolve()).then(function() { return new Promise(function(resolve, reject) {
       if(http) {
         http.sendRequest(url, { method: 'get', responseType: 'text' },
           function(response) { resolve(response.data); },
           function(response) {
+            if(response.status == 404) return reject(new Error(_('GregoBase has no chant with this ID.')));
             // -2: the secure connection failed (an unknown certificate, or the device's date and time are wrong)
             reject(new Error(response.status > 0? _('GregoBase answered {status}.', { status: response.status }) :
               response.status == -2? _("Couldn't connect securely to GregoBase. Check that this device's date and time are right. ({error})", { error: response.error }) :
               (response.error || _('No connection.'))));
           });
       } else {
+        // a failed fetch (no connection, or GregoBase refusing cross-origin requests again) offers to paste the GABC;
+        // an answer from GregoBase gives its own message
         fetch(url).then(function(response) {
-          if(!response.ok) throw new Error(_('GregoBase answered {status}.', { status: response.status }));
-          return response.text();
-        }).then(resolve, function(e) {
+          if(response.status == 404) return reject(new Error(_('GregoBase has no chant with this ID.')));
+          if(!response.ok) return reject(new Error(_('GregoBase answered {status}.', { status: response.status })));
+          return response.text().then(resolve);
+        }).catch(function(e) {
           var error = new Error(_("The app can't download from GregoBase here."));
           error.canPaste = true;
           reject(error);
@@ -331,7 +340,7 @@ var MyChants = (function() {
       e.preventDefault();
       var id = parseId($input.val());
       $paste.hide();
-      if(!id) return status($status, _('Paste a GregoBase link (…chant.php?id=…) or a number.'), true);
+      if(!id) return status($status, _('Paste a GregoBase link (…/chant/…) or a number.'), true);
       if(isOfficial(id)) return status($status, _('This chant is already in the list of ad libitum chants.'), true);
       status($status, _('Downloading GregoBase {id}…', { id: id }));
       $add.prop('disabled', true);
@@ -340,8 +349,8 @@ var MyChants = (function() {
       }, function(error) {
         status($status, error.message, true);
         if(error.canPaste) {
-          $pasteText.html(_('Open <a target="_blank" href="{url}">the chant on GregoBase</a>, ' +
-            'copy all the text in its <b>GABC</b> box (Ctrl+A, Ctrl+C) and paste it below.', { url: chantUrl(id) }));
+          $pasteText.html(_('Open <a target="_blank" href="{url}">the chant\'s GABC on GregoBase</a>, ' +
+            'copy all its text (Ctrl+A, Ctrl+C) and paste it below.', { url: chantUrl(id) + '/gabc?view=1' }));
           $paste.data('id', id).show();
         }
       }).then(function() { $add.prop('disabled', false); });

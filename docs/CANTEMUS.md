@@ -96,7 +96,7 @@ Cantemus/
 - As partituras são desenhadas pela biblioteca **Exsurge** (`exsurge.min.js`, compilada,
   não editamos).
 - **Partituras** são arquivos **GABC** (formato de texto do projeto Gregorio) em `gabc/<id>.gabc`,
-  em que `<id>` é o **ID do canto no GregoBase** (<https://gregobase.selapa.net>).
+  em que `<id>` é o **ID do canto no GregoBase** (<https://gregobase.net/>).
 
 ### 2.2. Os ad libitum no original
 
@@ -181,9 +181,9 @@ Acrescentava cantos à lista ad libitum oficial (o mesmo menu dos que já existi
 GregoBase no ar; Node.js; `npm install` feito na pasta `jgabc`.
 
 ### Como identificar um canto a partir de uma partitura
-1. Pelas primeiras palavras, procurar no índice do GregoBase (`incipit.php?letter=X`).
+1. Pelas primeiras palavras, procurar no GregoBase (<https://gregobase.net/>).
 2. Baixar o GABC de cada versão candidata
-   (`download.php?format=gabc&elem=1&id=<id>`) e comparar modo, clave, barras e as primeiras
+   (`https://gregobase.net/chant/<id>/gabc?view=1`) e comparar modo, clave, barras e as primeiras
    neumas com a imagem.
 3. Conferir o texto completo (versículos, doxologia).
 4. Arquivos baixados do GregoBase já trazem no nome o tipo, o canto e a versão
@@ -363,8 +363,9 @@ abrir um link ─► hashChanged() ─► syncAdLibExtras(hash) ─► recria os
   dos cantos oficiais, em ordem alfabética, com um `*` no fim do nome** (ex.: *Ave verum (teste) \**),
   e já fica selecionado. O `*` só aparece no menu; o nome guardado não muda. (Até 2026-11-21
   ficavam num grupo "My chants" separado; o usuário preferiu tudo junto.)
-- Na **web**, o GregoBase bloqueia o download (veja *CORS* abaixo); a janela então pede para
-  colar o GABC copiado da página do canto.
+- Na **web**, o canto também é baixado direto (desde 2026-12-14; veja *CORS* abaixo). Se o download
+  falhar (sem internet), a janela pede para colar o GABC, com um link para a página que mostra só o
+  GABC do canto (`gregobase.net/chant/<id>/gabc?view=1`).
 - A mesma janela lista os cantos da biblioteca, com uma lixeira para remover.
 - **Exportar e importar:** abaixo da lista, **"Export My chants"** gera um arquivo
   `my-chants-AAAA-MM-DD.mychants` com todos os cantos (com as partituras). No app, abre o
@@ -404,8 +405,8 @@ código), mas some se o app for desinstalado ou os dados do site forem apagados.
 |---|---|
 | `get(id)`, `list()`, `add(id, name, gabc)`, `remove(id)` | Biblioteca no `localStorage` |
 | `onChange(f)` | Avisa quem precisa (os menus) quando a biblioteca muda |
-| `parseId(texto)` | Aceita `3973`, `…chant.php?id=3973` ou o link de download |
-| `download(id)` | Baixa o GABC: usa `cordova.plugin.http` se existir (app); senão tenta `fetch` (web, falha por CORS e marca o erro com `canPaste`) |
+| `parseId(texto)` | Aceita `3973`, `gregobase.net/chant/3973` (e o link de download `…/chant/3973/gabc`) ou o link antigo `…chant.php?id=3973` |
+| `download(id)` | Baixa o GABC: usa `cordova.plugin.http` se existir (app); senão `fetch` (web); se a conexão falhar, marca o erro com `canPaste`. 404 = "não há canto com este número". Tira do cabeçalho a linha `%` e as `annotation:` que o GregoBase novo acrescenta (como o `download-gabc.js` do Benjamin) |
 | `install(id, nome)` | `download` + `add`; o nome vem do cabeçalho `name:` do GABC |
 | `checkGabc(texto)` | Valida o conteúdo; reconhece a resposta "Wrong id" do GregoBase |
 | `showAddDialog(opções)` | A janela "Add a chant from GregoBase" (adicionar, colar GABC, listar, remover) |
@@ -433,10 +434,11 @@ código), mas some se o app for desinstalado ou os dados do site forem apagados.
 
 ### CORS e o plugin nativo
 - Navegadores só deixam uma página ler dados de outro site se esse site enviar o cabeçalho
-  `Access-Control-Allow-Origin`. O GregoBase **não envia** (testado em 2026-11-20).
+  `Access-Control-Allow-Origin`. O GregoBase antigo (`gregobase.selapa.net`) **não enviava**; o novo
+  (**`gregobase.net`**, desde o Chant Tools 1.19.5, 2026-12-14) **envia** (`*`), e o site baixa direto.
 - No app, o plugin **`cordova-plugin-advanced-http`** faz a requisição pelo Android, fora do
   navegador, sem essa restrição. Ele só existe no branch `cantemus-app` (`package.json`).
-- Se um dia o GregoBase liberar o CORS, a versão web passa a baixar sozinha, sem mudar nada.
+- Se o GregoBase voltar a bloquear, a versão web volta a pedir para colar o GABC, sem mudar nada.
 
 ### Android 7.0 e o certificado do GregoBase
 - O GregoBase usa certificado da **Let's Encrypt**, cuja raiz (**ISRG Root X1**) só entrou no
@@ -474,7 +476,7 @@ código), mas some se o app for desinstalado ou os dados do site forem apagados.
 - Mudou o `config.xml`? Recrie a plataforma (`cordova platform rm android && cordova platform add android`).
 
 ### Dependências
-GregoBase (`download.php`); `cordova-plugin-advanced-http` e `cordova-plugin-x-socialsharing` (app); `localStorage`; jQuery;
+GregoBase (`gregobase.net/chant/<id>/gabc`); `cordova-plugin-advanced-http` e `cordova-plugin-x-socialsharing` (app); `localStorage`; jQuery;
 funções do Benjamin: `populate`, `mapNameToTitle`, `miscChants`, `updatePart`, `hashChanged`,
 `lastHandledHash`, `selCustom`; e, da funcionalidade dos vários cantos por ad libitum (seção 4), `$adLibTemplate`, `adLibGroups`
 e `syncAdLibExtras`. **My chants depende dela** (não funciona sem ela).

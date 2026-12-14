@@ -34,7 +34,7 @@ here and are now part of Chant Tools (1.19.0 and 1.19.2).
 
 ## What's different from Chant Tools
 
-- **My chants:** add any chant from [GregoBase](https://gregobase.selapa.net/) to the ad libitum
+- **My chants:** add any chant from [GregoBase](https://gregobase.net/) to the ad libitum
   menus. Choose **"+ Add a chant from GregoBase…"** at the top of an ad libitum menu and paste the
   chant's link or number; the **(i)** button explains how to find it. Your chants appear in
   alphabetical order among the others, marked with `*`, and also work offline.
@@ -71,7 +71,7 @@ Next to the dark mode button there is a language menu: **English**, **Português
 
 - [Chant Tools](https://github.com/bbloomf/jgabc) by Benjamin Bloomfield: almost all of what you
   see is his work.
-- The chants added with My chants come from [GregoBase](https://gregobase.selapa.net/).
+- The chants added with My chants come from [GregoBase](https://gregobase.net/).
 - Like Chant Tools, Cantemus is in the public domain ([The Unlicense](LICENSE)).
 
 ## For developers
@@ -116,7 +116,7 @@ repetitur dos hinos nasceram aqui e hoje fazem parte do Chant Tools (1.19.0 e 1.
 
 ## O que muda em relação ao Chant Tools
 
-- **Meus cantos (My chants):** qualquer canto do [GregoBase](https://gregobase.selapa.net/) pode
+- **Meus cantos (My chants):** qualquer canto do [GregoBase](https://gregobase.net/) pode
   ser adicionado aos menus ad libitum. Escolha **"+ Adicionar um canto do GregoBase…"** no alto de
   um menu ad libitum e cole o link ou o número do canto; o botão **(i)** explica como encontrá-lo.
   Os seus cantos aparecem em ordem alfabética entre os demais, marcados com `*`, e funcionam também
@@ -154,7 +154,7 @@ Ao lado do botão do modo escuro há um menu de idioma: **English**, **Portuguê
 
 - [Chant Tools](https://github.com/bbloomf/jgabc), de Benjamin Bloomfield: quase tudo o que você vê
   é trabalho dele.
-- Os cantos adicionados pelo Meus cantos vêm do [GregoBase](https://gregobase.selapa.net/).
+- Os cantos adicionados pelo Meus cantos vêm do [GregoBase](https://gregobase.net/).
 - Como o Chant Tools, o Cantemus é de domínio público ([The Unlicense](LICENSE)).
 
 ## Para programadores
