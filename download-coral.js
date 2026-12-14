@@ -16,7 +16,7 @@ const { cleanGregobaseGabc, moveStarsBeforeBars, resyllabifyLatin, accentFirstWo
 const { accentLatinWord } = require('./gabc-latin-accents');
 const { wrapRepeatCueInNlba } = require('./repeat-cue.js');
 
-var url = 'https://gregobase.selapa.net/download.php?format=gabc&elem=1&id=';
+var url = id => `https://gregobase.net/chant/${id}/gabc?elem=1`;
 
 // the official ad libitum chants
 var official = {};
@@ -60,6 +60,11 @@ if(noId.length) console.info(`Without a GregoBase ID (left out): ${noId.join('; 
 var issues = {};
 function treat(fileData, id) {
   var header = fileData.slice(0, fileData.indexOf('\n%%\n') + 4);
+  // gregobase.net begins each file with a comment giving the chant's URL, gives every score annotations
+  // and puts a space after each header's colon; the files keep the headers as the old site gave them
+  // (as download-gabc.js does)
+  fileData = header.replace(/^(?:%(?!%)|annotation:).*\n/gm, '').replace(/^([\w-]+): /gm, '$1:') + fileData.slice(header.length);
+  header = fileData.slice(0, fileData.indexOf('\n%%\n') + 4);
   var content = fileData.slice(header.length);
   var h = gabc.getHeader(header);
   if(!h.name || !/\([cf]b?[1-4]\)/.test(content)) throw `${id}: not a GABC file`;
@@ -76,7 +81,7 @@ function treat(fileData, id) {
 
 function download(id) {
   return new Promise((resolve, reject) => {
-    https.get(url + id, result => {
+    https.get(url(id), result => {
       if(result.statusCode != 200) return reject(`${id}: HTTP ${result.statusCode}`);
       var data = '';
       result.setEncoding('utf8');
